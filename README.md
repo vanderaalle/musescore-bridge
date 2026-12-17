@@ -13,6 +13,11 @@ Demo video (3 min, an assistant writing chords, a tremolo, dynamics and a cresce
 score on request):
 
 
+
+https://github.com/user-attachments/assets/9d5d55d4-ad15-4cda-8c83-389810925fca
+
+
+
 Tested with MuseScore Studio 4.7.8 (Linux AppImage) and Python 3.12, `websockets` 10+.
 The plugin, client and tests were written largely with an AI coding assistant and checked by hand
 against a running MuseScore; treat it as a working tool, not a polished product.
