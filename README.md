@@ -115,6 +115,17 @@ for example
 ]}
 ```
 
+## Fixing silent dynamics
+
+`fix_dynamics.py` repairs dynamics that show but do not play: ones saved as plain text
+(`other-dynamics` with text "mf"), as older plugins, some imports, or msbridge's own fallback
+write them. It turns every such dynamic with a known marking into the real one, with MuseScore's
+default velocity, in the score and its parts. Close the score first; the old file is kept as `.bak`.
+
+```bash
+python3 fix_dynamics.py score.mscz
+```
+
 ## Known limits
 
 - Start the plugin by hand after every MuseScore launch (see above).
@@ -123,7 +134,7 @@ for example
   contains them is several Ctrl+Z, and they are not rolled back with the rest on error.
 - `read` does not report slurs, hairpins or other spanners.
 - A dynamic whose type MuseScore does not accept falls back to text, which shows but does not play;
-  the reply then says `"silent": true`.
+  the reply then says `"silent": true` (fix it later with `fix_dynamics.py`).
 - Positions are bar + beat only; pickup bars and mid-score time-signature changes are not handled
   specially.
 - Plugin errors go to MuseScore's log (on Linux `~/.local/share/MuseScore/MuseScore4/logs/`).

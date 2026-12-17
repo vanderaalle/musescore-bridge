@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 (2026-12-17)
+
+- `fix_dynamics.py`: turns silent text dynamics in a .mscz into real ones that play.
+
 ## 0.1.0 (2026-12-17)
 
 First public version.
