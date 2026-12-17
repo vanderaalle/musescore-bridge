@@ -10,7 +10,8 @@ back whole. It was written so that an AI assistant (or any script) can make edit
 are looking at, but nothing in it depends on a particular assistant.
 
 Demo video (3 min, an assistant writing chords, a tremolo, dynamics and a crescendo into an open
-score on request): [demo/msbridge-demo.mp4](demo/msbridge-demo.mp4)
+score on request):
+
 
 Tested with MuseScore Studio 4.7.8 (Linux AppImage) and Python 3.12, `websockets` 10+.
 The plugin, client and tests were written largely with an AI coding assistant and checked by hand
